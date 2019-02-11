@@ -5,6 +5,7 @@
 -----------------------------------------------------------------------------------------
 
 -- hide the status bar
+--yes.
 display.setStatusBar( display.HiddenStatusBar )
 
 -- include the Corona "composer" module
