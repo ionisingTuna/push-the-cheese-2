@@ -1,1 +1,55 @@
-# push-the-cheese-2
+# Push The Cheese 2
+
+Two players, one phone. Each player taps their own half of the screen to shove
+the cheese toward the opponent's edge. Get the cheese past the edge to score.
+The score is read aloud, red side first. First to 3 wins.
+
+Built with [Solar2D](https://solar2d.com/) (the free, open-source successor to
+the Corona SDK this project was originally written against).
+
+## Run it
+
+1. Install the [Solar2D Simulator](https://solar2d.com/#download).
+2. Open this folder as a project (Solar2D looks for `main.lua` in the project
+   root).
+3. Press the play button. The game is landscape-only.
+
+Red is on the left, blue is on the right. Tap fast.
+
+## Build
+
+Solar2D builds for Android (APK/AAB) and iOS from the Simulator via
+**File > Build**. `build.settings` and `config.lua` are already set up:
+landscape-right orientation, the app icons in this folder, and the iOS
+`Images.xcassets` asset catalog. The game needs no network permissions.
+
+Compiled builds live outside the repo now; attach any you want to keep to a
+GitHub Release instead of committing them. (The old committed APKs, including
+some from unrelated apps, were removed in the revival — they're still in git
+history if you need one back.)
+
+## Project layout
+
+- `main.lua` — the whole game (single file, no scenes)
+- `config.lua`, `build.settings` — Solar2D project configuration
+- `assets/` — art, the voice score readouts (`nil`, `one`, `two`, `oneAll`,
+  `twoAll`, `redWins`, `blueWins`), and the bundled font
+- `assets/proj/` — the REAPER project the voice lines were recorded with
+  (excluded from builds)
+- `feature/` — store-listing screenshots
+- `Images.xcassets/`, `LaunchScreen.storyboardc/` — iOS icon/launch resources
+
+## History
+
+The repo held two half-finished things: a Corona shell whose `main.lua` jumped
+straight into a `menu` scene that was never committed, and a complete Gideros
+(a different Lua engine) prototype hidden in `assets/.main.lua`. The revival
+ports the Gideros game logic — including the spoken score, read red-then-blue —
+into a working Solar2D `main.lua`, so the project runs again. The original
+prototype file was removed; it's in git history.
+
+## Credits
+
+- Font: [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display)
+  by Emre Parlak, licensed under the SIL Open Font License (`assets/OFL.txt`)
+- Voice lines and sounds: the author (REAPER project in `assets/proj/`)
