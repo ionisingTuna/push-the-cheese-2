@@ -18,9 +18,9 @@ settings =
 	--
 	android =
 	{
+		-- The game is fully offline: no permissions required.
 		usesPermissions =
 		{
-			"android.permission.INTERNET",
 		},
 	},
 
@@ -34,6 +34,7 @@ settings =
 		{
 			UIStatusBarHidden = false,
 			UILaunchStoryboardName = "LaunchScreen",
+			UIAppFonts = { "assets/MajorMonoDisplay-Regular.ttf" },
 		},
 	},
 
@@ -51,7 +52,7 @@ settings =
 	excludeFiles =
 	{
 		-- Exclude unnecessary files for each platform
-		all = { "Icon.png", "Icon-*dpi.png", "Images.xcassets", },
+		all = { "Icon.png", "Icon-*dpi.png", "Images.xcassets", "assets/proj/*", "feature/*", "feature.png", "featurebig.png", "*.txt", "*.reapeaks" },
 		android = { "LaunchScreen.storyboardc", },
 	},
 }
