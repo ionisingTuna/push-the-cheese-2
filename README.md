@@ -1,5 +1,7 @@
 # Push The Cheese 2
 
+[![CI](https://github.com/ionisingTuna/push-the-cheese-2/actions/workflows/ci.yml/badge.svg)](https://github.com/ionisingTuna/push-the-cheese-2/actions/workflows/ci.yml)
+
 Two players, one phone. Each player taps their own half of the screen to shove
 the cheese toward the opponent's edge. Get the cheese past the edge to score.
 The score is read aloud, red side first. First to 3 wins.
@@ -38,6 +40,13 @@ history if you need one back.)
   (excluded from builds)
 - `feature/` — store-listing screenshots
 - `Images.xcassets/`, `LaunchScreen.storyboardc/` — iOS icon/launch resources
+
+## Web version
+
+A browser port lives in the private repo
+[`ionisingTuna/push-the-cheese-web`](https://github.com/ionisingTuna/push-the-cheese-web):
+same rules and tap physics in plain HTML/JS, with the score read out by the
+Web Speech API instead of the recorded voice lines.
 
 ## History
 
