@@ -1,5 +1,7 @@
 # Push The Cheese 2
 
+[Watch the 8 second promo](promo/promo.mp4)
+
 [![CI](https://github.com/ionisingTuna/push-the-cheese-2/actions/workflows/ci.yml/badge.svg)](https://github.com/ionisingTuna/push-the-cheese-2/actions/workflows/ci.yml)
 
 Two players, one phone. Each player taps their own half of the screen to shove
