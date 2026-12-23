@@ -62,3 +62,27 @@ prototype file was removed; it's in git history.
 - Font: [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display)
   by Emre Parlak, licensed under the SIL Open Font License (`assets/OFL.txt`)
 - Voice lines and sounds: the author (REAPER project in `assets/proj/`)
+
+## Code architecture
+
+```mermaid
+flowchart TD
+    Start["Solar2D runs main.lua"] --> Touch["Touch handler chooses a side"]
+    Touch --> Push["Move the cheese toward the opposite edge"]
+    Push --> Goal["Crossing an edge scores a goal"]
+    Goal --> Score["Update scoreboard and announce the score"]
+    Sound["Bundled score and victory audio"] --> Score
+    Goal --> Win["First to three: play victory audio and show alert"]
+    Win --> Reset["Reset after the alert"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    Repo["Clone this repository"] --> Sim["Open the project in the Solar2D Simulator"]
+    Sim --> Play["Run main.lua in landscape"]
+    Sim --> Build["Optional: use File > Build"]
+    Settings["config.lua and build.settings"] --> Build
+    Build --> Mobile["Android or iOS build"]
+```
