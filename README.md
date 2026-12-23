@@ -9,6 +9,12 @@ The score is read aloud, red side first. First to 3 wins.
 Built with [Solar2D](https://solar2d.com/) (the free, open-source successor to
 the Corona SDK this project was originally written against).
 
+## Screenshots
+
+![Mid-match with the yellow cheese over the red and blue play areas, and red leading 2 to 1](./feature/screen01.jpg)
+
+An original store-listing screenshot from the Solar2D game.
+
 ## Run it
 
 1. Install the [Solar2D Simulator](https://solar2d.com/#download).
