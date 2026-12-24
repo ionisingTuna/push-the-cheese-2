@@ -17,6 +17,9 @@ jobs:
       - name: Parse-check the Lua sources
         run: luac5.1 -p main.lua config.lua build.settings
 
+      - name: Run headless game tests
+        run: lua5.1 tests/game_test.lua
+
       - name: Verify every asset the code references exists
         run: |
           set -euo pipefail
