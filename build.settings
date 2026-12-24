@@ -52,7 +52,7 @@ settings =
 	excludeFiles =
 	{
 		-- Exclude unnecessary files for each platform
-		all = { "Icon.png", "Icon-*dpi.png", "Images.xcassets", "assets/proj/*", "feature/*", "feature.png", "featurebig.png", "*.txt", "*.reapeaks" },
+		all = { "Icon.png", "Icon-*dpi.png", "Images.xcassets", "assets/proj/*", "feature/*", "feature.png", "featurebig.png", "tests/*", "*.txt", "*.reapeaks" },
 		android = { "LaunchScreen.storyboardc", },
 	},
 }

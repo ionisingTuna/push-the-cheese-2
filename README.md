@@ -26,6 +26,11 @@ An original store-listing screenshot from the Solar2D game.
 
 Red is on the left, blue is on the right. Tap fast.
 
+## Tests
+
+From the project root, run `lua5.1 tests/game_test.lua`. The tests run
+`main.lua` with stubbed Solar2D APIs, so no simulator is needed.
+
 ## Build
 
 Solar2D builds for Android (APK/AAB) and iOS from the Simulator via
