@@ -58,7 +58,7 @@ history if you need one back.)
 
 ## Web version
 
-A browser port lives in the private repo
+A browser port lives in
 [`ionisingTuna/push-the-cheese-web`](https://github.com/ionisingTuna/push-the-cheese-web):
 same rules and tap physics in plain HTML/JS, with the score read out by the
 Web Speech API instead of the recorded voice lines.
